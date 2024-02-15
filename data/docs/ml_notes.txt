@@ -1,0 +1,9 @@
+Machine learning is the study of algorithms that improve through experience.
+
+Data scientists often split datasets into training, validation, and test sets to estimate generalization.
+
+Retrieval-augmented generation combines search over a document index with text generation from a language model.
+
+Vector databases store embedding vectors so similar passages can be retrieved by cosine distance.
+
+Indiana University MS Data Science students practice end-to-end ML workflows including feature engineering and model evaluation.
